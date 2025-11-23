@@ -1,0 +1,44 @@
+.loading-screen {
+    background: #f9f9f7;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.spinner-ring {
+    width: 550px;
+    height: 550px;
+    background: transparent;
+    border: 25px dotted #02b0c7;
+    border-style: solid solid dotted dashed;
+    border-radius: 50%;
+    position: relative;
+    animation: rotate-loader 3.5s linear infinite;
+}
+
+
+.pointer {
+    position: absolute;
+    bottom: -3%;
+    left: 68%;
+    transform: rotate(150deg);
+    width: 0;
+    height: 0;
+    border-top: 48px solid transparent;
+    border-bottom: 48px solid transparent;
+    border-left: 105px solid #02b0c7;
+    filter: drop-shadow(2px 2px 4px rgba(2, 176, 199, 0.3));
+}
+
+@keyframes rotate-loader {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
